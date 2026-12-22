@@ -25,3 +25,4 @@
 - separate the dough into anywhere between 12 and 20 balls, evenly space them on the baking sheet
 - put the baking sheet as close to the top of the oven as possible, so the fan does not hit the cookies directly
 - bake for ~4 mins, or until ready
+  - cookies when done: ![fully baked cookies](./done-cookies.jpg)
